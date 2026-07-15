@@ -1,0 +1,8 @@
+# This project relies entirely on the Python 3 Standard Library.
+# No external package dependencies are required to run this application.
+#
+# Standard libraries used:
+# - tkinter (GUI Toolkit)
+# - json (Data serialization)
+# - os (System path configurations)
+# - typing (Type hints)

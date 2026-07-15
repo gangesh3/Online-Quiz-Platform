@@ -1,0 +1,110 @@
+{
+    "General Knowledge": [
+        {
+            "question": "Which country is home to the Kangaroo?",
+            "options": ["Austria", "Australia", "South Africa", "New Zealand"],
+            "correct_answer": "Australia"
+        },
+        {
+            "question": "Which is the largest ocean on Earth?",
+            "options": ["Atlantic Ocean", "Indian Ocean", "Southern Ocean", "Pacific Ocean"],
+            "correct_answer": "Pacific Ocean"
+        },
+        {
+            "question": "What is the capital city of Japan?",
+            "options": ["Seoul", "Beijing", "Tokyo", "Bangkok"],
+            "correct_answer": "Tokyo"
+        },
+        {
+            "question": "Who wrote the play 'Romeo and Juliet'?",
+            "options": ["William Shakespeare", "Charles Dickens", "Mark Twain", "Jane Austen"],
+            "correct_answer": "William Shakespeare"
+        },
+        {
+            "question": "What is the smallest country in the world?",
+            "options": ["Monaco", "Vatican City", "San Marino", "Liechtenstein"],
+            "correct_answer": "Vatican City"
+        }
+    ],
+    "Science": [
+        {
+            "question": "What is the chemical symbol for Water?",
+            "options": ["CO2", "H2O", "NaCl", "O2"],
+            "correct_answer": "H2O"
+        },
+        {
+            "question": "Which planet in our solar system is known as the Red Planet?",
+            "options": ["Venus", "Jupiter", "Mars", "Saturn"],
+            "correct_answer": "Mars"
+        },
+        {
+            "question": "What gas do plants absorb during photosynthesis?",
+            "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+            "correct_answer": "Carbon Dioxide"
+        },
+        {
+            "question": "What is the powerhouse of the cell?",
+            "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi Apparatus"],
+            "correct_answer": "Mitochondria"
+        },
+        {
+            "question": "At what temperature does pure water freeze?",
+            "options": ["0 degrees Celsius", "32 degrees Celsius", "100 degrees Celsius", "-10 degrees Celsius"],
+            "correct_answer": "0 degrees Celsius"
+        }
+    ],
+    "Technology": [
+        {
+            "question": "What does CPU stand for?",
+            "options": ["Central Process Unit", "Computer Processing Unit", "Central Processing Unit", "Core Processing Unit"],
+            "correct_answer": "Central Processing Unit"
+        },
+        {
+            "question": "Which of the following is NOT a programming language?",
+            "options": ["Python", "HTML", "Java", "C++"],
+            "correct_answer": "HTML"
+        },
+        {
+            "question": "Who is credited with co-founding Microsoft alongside Bill Gates?",
+            "options": ["Steve Jobs", "Paul Allen", "Steve Ballmer", "Larry Page"],
+            "correct_answer": "Paul Allen"
+        },
+        {
+            "question": "What is the primary function of a Router?",
+            "options": ["To store files", "To display graphics", "To forward data packets between computer networks", "To run calculations"],
+            "correct_answer": "To forward data packets between computer networks"
+        },
+        {
+            "question": "Which operating system is represented by a green robot mascot?",
+            "options": ["iOS", "Windows", "Linux", "Android"],
+            "correct_answer": "Android"
+        }
+    ],
+    "Sports": [
+        {
+            "question": "How many players are there on a standard soccer team on the field?",
+            "options": ["9", "10", "11", "12"],
+            "correct_answer": "11"
+        },
+        {
+            "question": "Which country won the FIFA World Cup in 2022?",
+            "options": ["Brazil", "France", "Argentina", "Germany"],
+            "correct_answer": "Argentina"
+        },
+        {
+            "question": "In which sport would you use a shuttlecock?",
+            "options": ["Tennis", "Badminton", "Table Tennis", "Squash"],
+            "correct_answer": "Badminton"
+        },
+        {
+            "question": "How many rings are there on the Olympic flag?",
+            "options": ["4", "5", "6", "7"],
+            "correct_answer": "5"
+        },
+        {
+            "question": "What is the maximum score possible in a single game of bowling?",
+            "options": ["150", "200", "300", "400"],
+            "correct_answer": "300"
+        }
+    ]
+}

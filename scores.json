@@ -1,0 +1,44 @@
+[
+    {
+        "player_name": "Alice Smith",
+        "category": "Technology",
+        "correct": 5,
+        "total": 5,
+        "percentage": 100.0
+    },
+    {
+        "player_name": "Bob Jones",
+        "category": "Science",
+        "correct": 4,
+        "total": 5,
+        "percentage": 80.0
+    },
+    {
+        "player_name": "Charlie Brown",
+        "category": "Sports",
+        "correct": 3,
+        "total": 5,
+        "percentage": 60.0
+    },
+    {
+        "player_name": "Test Player",
+        "category": "General Knowledge",
+        "correct": 1,
+        "total": 5,
+        "percentage": 20.0
+    },
+    {
+        "player_name": "gangesh",
+        "category": "General Knowledge",
+        "correct": 2,
+        "total": 5,
+        "percentage": 40.0
+    },
+    {
+        "player_name": "gangesh1",
+        "category": "Science",
+        "correct": 4,
+        "total": 5,
+        "percentage": 80.0
+    }
+]
